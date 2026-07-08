@@ -1,0 +1,8 @@
+StatDetectLLM/
+AIGD-Dataset/
+__pycache__/
+.ipynb_checkpoints/
+venv/
+*.pyc
+.DS_Store
+datasets/*_combined.json
