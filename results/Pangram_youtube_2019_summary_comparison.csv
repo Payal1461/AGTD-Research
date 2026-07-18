@@ -1,0 +1,4 @@
+Channel,Political Lean,Years Covered,Sample Size,Valid Predictions,% Flagged as AI (strict: AI only),% Flagged as AI (broad: AI + Mixed)
+CNN,Liberal,2019,1000,1000,0.0,0.0
+Fox,Conservative,2019,1000,1000,0.0,0.0
+MSNBC,Liberal,2019,1000,1000,0.0,0.0
